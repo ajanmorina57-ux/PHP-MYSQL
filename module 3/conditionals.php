@@ -10,7 +10,7 @@
 
     $a = 50;
     $b = 10;
-    if (a==b){
+    if ($a == $b){
         echo "yes";
     } else {
         echo "no";

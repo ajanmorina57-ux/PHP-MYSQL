@@ -9,7 +9,7 @@ $cats = array(
 
 );
 
-echo $cats
+print_r($cats);
 
 
 

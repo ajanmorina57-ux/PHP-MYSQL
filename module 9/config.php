@@ -1,7 +1,7 @@
 <?php
 
 $host = "localhost";
-$db = "schooldb";
+$db = "database";
 $user = "root";
 $password = "";
 
