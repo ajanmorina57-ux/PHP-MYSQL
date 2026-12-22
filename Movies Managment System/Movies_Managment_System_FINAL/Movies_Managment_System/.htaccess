@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# These are standalone PHP pages. Strip extra URL segments that would make
+# the browser resolve relative stylesheets, links and form actions incorrectly.
+RewriteCond %{REQUEST_URI} ^((?:/[^/]+)*/[A-Za-z0-9_]+\.php)/.*$
+RewriteRule ^[A-Za-z0-9_]+\.php/ %1 [R=307,L]
