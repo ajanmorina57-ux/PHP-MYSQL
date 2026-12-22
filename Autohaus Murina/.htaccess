@@ -1,0 +1,3 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:config|includes|database|storage)(?:/|$) - [F,NC]
